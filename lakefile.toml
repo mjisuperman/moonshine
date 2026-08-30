@@ -1,0 +1,14 @@
+name = "moonshine_paper"
+version = "0.1.0"
+defaultTargets = ["MoonshinePaper"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+path = "/Users/apple/Desktop/数学/zero_sum_lean/.lake/packages/mathlib"
+
+[[lean_lib]]
+name = "MoonshinePaper"

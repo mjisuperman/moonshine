@@ -1,0 +1,153 @@
+/-- Near-integer instance: D = 3, n = 3 (exact value from Appendix B). -/
+def cD_3_3 : ℤ := -7168
+
+theorem dvd_cD_3_3 : (2:ℕ)^10 ∣ cD_3_3.natAbs := by decide
+
+theorem anti_cD_3_3 : ¬ (2:ℕ)^11 ∣ cD_3_3.natAbs := by decide
+
+/-- Near-integer instance: D = 3, n = 4 (exact value from Appendix B). -/
+def cD_3_4 : ℤ := 30720
+
+theorem dvd_cD_3_4 : (2:ℕ)^11 ∣ cD_3_4.natAbs := by decide
+
+theorem anti_cD_3_4 : ¬ (2:ℕ)^12 ∣ cD_3_4.natAbs := by decide
+
+/-- Near-integer instance: D = 7, n = 3 (exact value from Appendix B). -/
+def cD_7_3 : ℤ := -675840
+
+theorem dvd_cD_7_3 : (2:ℕ)^12 ∣ cD_7_3.natAbs := by decide
+
+theorem anti_cD_7_3 : ¬ (2:ℕ)^13 ∣ cD_7_3.natAbs := by decide
+
+/-- Near-integer instance: D = 7, n = 4 (exact value from Appendix B). -/
+def cD_7_4 : ℤ := 6266880
+
+theorem dvd_cD_7_4 : (2:ℕ)^13 ∣ cD_7_4.natAbs := by decide
+
+theorem anti_cD_7_4 : ¬ (2:ℕ)^14 ∣ cD_7_4.natAbs := by decide
+
+/-- Near-integer instance: D = 11, n = 3 (exact value from Appendix B). -/
+def cD_11_3 : ℤ := -20751360
+
+theorem dvd_cD_11_3 : (2:ℕ)^10 ∣ cD_11_3.natAbs := by decide
+
+theorem anti_cD_11_3 : ¬ (2:ℕ)^11 ∣ cD_11_3.natAbs := by decide
+
+/-- Near-integer instance: D = 15, n = 3 (exact value from Appendix B). -/
+def cD_15_3 : ℤ := -366833664
+
+theorem dvd_cD_15_3 : (2:ℕ)^12 ∣ cD_15_3.natAbs := by decide
+
+theorem anti_cD_15_3 : ¬ (2:ℕ)^13 ∣ cD_15_3.natAbs := by decide
+
+/-- Near-integer instance: D = 15, n = 4 (exact value from Appendix B). -/
+def cD_15_4 : ℤ := 9558024192
+
+theorem dvd_cD_15_4 : (2:ℕ)^13 ∣ cD_15_4.natAbs := by decide
+
+theorem anti_cD_15_4 : ¬ (2:ℕ)^14 ∣ cD_15_4.natAbs := by decide
+
+/-- Near-integer instance: D = 23, n = 3 (exact value from Appendix B). -/
+def cD_23_3 : ℤ := -44925947904
+
+theorem dvd_cD_23_3 : (2:ℕ)^12 ∣ cD_23_3.natAbs := by decide
+
+theorem anti_cD_23_3 : ¬ (2:ℕ)^13 ∣ cD_23_3.natAbs := by decide
+
+/-- Near-integer instance: D = 23, n = 4 (exact value from Appendix B). -/
+def cD_23_4 : ℤ := 2545507246080
+
+theorem dvd_cD_23_4 : (2:ℕ)^13 ∣ cD_23_4.natAbs := by decide
+
+theorem anti_cD_23_4 : ¬ (2:ℕ)^14 ∣ cD_23_4.natAbs := by decide
+
+/-- Near-integer instance: D = 35, n = 3 (exact value from Appendix B). -/
+def cD_35_3 : ℤ := -16168260642816
+
+theorem dvd_cD_35_3 : (2:ℕ)^11 ∣ cD_35_3.natAbs := by decide
+
+theorem anti_cD_35_3 : ¬ (2:ℕ)^12 ∣ cD_35_3.natAbs := by decide
+
+/-- Near-integer instance: D = 63, n = 3 (exact value from Appendix B). -/
+def cD_63_3 : ℤ := -720117688765140992
+
+theorem dvd_cD_63_3 : (2:ℕ)^12 ∣ cD_63_3.natAbs := by decide
+
+theorem anti_cD_63_3 : ¬ (2:ℕ)^13 ∣ cD_63_3.natAbs := by decide
+
+/-- Near-integer instance: D = 99, n = 3 (exact value from Appendix B). -/
+def cD_99_3 : ℤ := -32765644654994572443648
+
+theorem dvd_cD_99_3 : (2:ℕ)^26 ∣ cD_99_3.natAbs := by decide
+
+theorem anti_cD_99_3 : ¬ (2:ℕ)^27 ∣ cD_99_3.natAbs := by decide
+
+/-- Near-integer instance: D = 115, n = 3 (exact value from Appendix B). -/
+def cD_115_3 : ℤ := -2050298477644060720889856
+
+theorem dvd_cD_115_3 : (2:ℕ)^28 ∣ cD_115_3.natAbs := by decide
+
+theorem anti_cD_115_3 : ¬ (2:ℕ)^29 ∣ cD_115_3.natAbs := by decide
+
+/-- Near-integer instance: D = 147, n = 3 (exact value from Appendix B). -/
+def cD_147_3 : ℤ := -3700366693745098677341388800
+
+theorem dvd_cD_147_3 : (2:ℕ)^40 ∣ cD_147_3.natAbs := by decide
+
+theorem anti_cD_147_3 : ¬ (2:ℕ)^41 ∣ cD_147_3.natAbs := by decide
+
+/-- Near-integer instance: D = 175, n = 3 (exact value from Appendix B). -/
+def cD_175_3 : ℤ := -1381244510778359574141446651904
+
+theorem dvd_cD_175_3 : (2:ℕ)^52 ∣ cD_175_3.natAbs := by decide
+
+theorem anti_cD_175_3 : ¬ (2:ℕ)^53 ∣ cD_175_3.natAbs := by decide
+
+/-- Near-integer instance: D = 231, n = 3 (exact value from Appendix B). -/
+def cD_231_3 : ℤ := -54357034823441018317496846255128576
+
+theorem dvd_cD_231_3 : (2:ℕ)^63 ∣ cD_231_3.natAbs := by decide
+
+theorem anti_cD_231_3 : ¬ (2:ℕ)^64 ∣ cD_231_3.natAbs := by decide
+
+/-- Near-integer instance: D = 315, n = 3 (exact value from Appendix B). -/
+def cD_315_3 : ℤ := -49310192195384834603357508695732940439552
+
+theorem dvd_cD_315_3 : (2:ℕ)^86 ∣ cD_315_3.natAbs := by decide
+
+theorem anti_cD_315_3 : ¬ (2:ℕ)^87 ∣ cD_315_3.natAbs := by decide
+
+/-- Near-integer instance: D = 315, n = 4 (exact value from Appendix B). -/
+def cD_315_4 : ℤ := 151845142727900015355311860696502173773745618944
+
+theorem dvd_cD_315_4 : (2:ℕ)^104 ∣ cD_315_4.natAbs := by decide
+
+theorem anti_cD_315_4 : ¬ (2:ℕ)^105 ∣ cD_315_4.natAbs := by decide
+
+/-- Near-integer instance: D = 343, n = 3 (exact value from Appendix B). -/
+def cD_343_3 : ℤ := -3153975861499398719846252142664369158750208
+
+theorem dvd_cD_343_3 : (2:ℕ)^89 ∣ cD_343_3.natAbs := by decide
+
+theorem anti_cD_343_3 : ¬ (2:ℕ)^90 ∣ cD_343_3.natAbs := by decide
+
+/-- Near-integer instance: D = 375, n = 3 (exact value from Appendix B). -/
+def cD_375_3 : ℤ := -298922411640594246301614298754751121667915776
+
+theorem dvd_cD_375_3 : (2:ℕ)^95 ∣ cD_375_3.natAbs := by decide
+
+theorem anti_cD_375_3 : ¬ (2:ℕ)^96 ∣ cD_375_3.natAbs := by decide
+
+/-- Near-integer instance: D = 375, n = 4 (exact value from Appendix B). -/
+def cD_375_4 : ℤ := 3589660118575682367500654377564831966829571253207040
+
+theorem dvd_cD_375_4 : (2:ℕ)^119 ∣ cD_375_4.natAbs := by decide
+
+theorem anti_cD_375_4 : ¬ (2:ℕ)^120 ∣ cD_375_4.natAbs := by decide
+
+/-- The valuation table of Theorem 5.6: (D, n, v₂(c_D(n))): 21 exact entries;
+the fitted law is v₂(c_D(n)) ~ Dn/12. -/
+def valuationTable : List (ℕ × ℕ × ℕ) := [(3, 3, 10), (3, 4, 11), (7, 3, 12), (7, 4, 13), (11, 3, 10), (15, 3, 12), (15, 4, 13), (23, 3, 12), (23, 4, 13), (35, 3, 11), (63, 3, 12), (99, 3, 26), (115, 3, 28), (147, 3, 40), (175, 3, 52), (231, 3, 63), (315, 3, 86), (315, 4, 104), (343, 3, 89), (375, 3, 95), (375, 4, 119)]
+
+/-- Every computed entry has v₂ ≥ 10. -/
+theorem table_min_valuation : ∀ r ∈ valuationTable, 10 ≤ r.2.2 := by decide
