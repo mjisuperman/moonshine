@@ -8,7 +8,7 @@ relaxedAutoImplicit = false
 
 [[require]]
 name = "mathlib"
-path = "/Users/apple/Desktop/数学/zero_sum_lean/.lake/packages/mathlib"
+path = "../../zero_sum_lean/.lake/packages/mathlib"
 
 [[lean_lib]]
 name = "MoonshinePaper"
